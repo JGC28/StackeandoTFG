@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79838614515",
+    "project_id": "stackeandotfg-32278",
+    "storage_bucket": "stackeandotfg-32278.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79838614515:android:6101bf8f9c69290d4a7886",
+        "android_client_info": {
+          "package_name": "com.example.stackeandotfg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlsboocy0CSNO0o5x7zzoFkw396FgXKg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
